@@ -1,10 +1,10 @@
 {
  "shop": "https://www.knuspr.de/rette-lebensmittel",
  "shop_name": "Knuspr",
- "last_run": "2026-12-19T13:00:49+00:00",
- "last_change": "2026-12-19T13:00:49+00:00",
- "products": 70,
- "variants": 70,
- "last_run_events": 3,
+ "last_run": "2026-12-19T13:05:24+00:00",
+ "last_change": "2026-12-19T13:05:24+00:00",
+ "products": 66,
+ "variants": 66,
+ "last_run_events": 9,
  "started": "2026-11-20T12:38:07+00:00"
 }
